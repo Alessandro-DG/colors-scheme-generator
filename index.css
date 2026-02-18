@@ -1,0 +1,113 @@
+*, *:before, *:after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --gray-300: #D1D5DB;
+    --gray-700: #374151;
+}
+
+.hidden {
+    display: none;
+}
+
+body {
+    max-width: 550px;
+    margin: 0 auto;
+    background-color: #F7FAFC;
+}
+
+main {
+    height: 100vh;
+}
+
+#form-section form {
+    display: flex;
+    gap: 8px;
+    padding: 1.5em 1.25em;
+    align-items: center;
+    background-color: white;
+}
+#form-section input {
+    height: 34px;
+    width: 42px;
+    border: none;
+}
+
+.select-wrapper {
+    flex-grow: 1;
+    position: relative;
+}
+
+.select-wrapper .chevron-icon {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    pointer-events: none;
+    color: #9CA3AF;
+}
+
+#form-section select {
+    padding: 8px 16px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    border-radius: 6px;
+    border: 1px solid var(--gray-300);
+    appearance: none;
+    position: relative;
+    width: 100%;
+}
+
+#form-section button {
+    font-family: Inter, sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--gray-700);
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: 1px solid var(--gray-300);
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    background-color: white;
+}
+
+#color-schema-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30px, 1fr));
+    height: calc(100% - 10rem);
+}
+.color-box {
+    cursor: pointer;
+}
+
+.color-name {
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+    line-height: 2;
+    text-transform: uppercase;
+    color: #2B283A;
+    font-weight: 500;
+    font-family: Inter, sans-serif;
+}
+
+#toast {
+    position: fixed;
+    top: 0;
+    bottom: 20%;
+    left: 0;
+    right: 0;
+    margin: auto auto 0 auto;
+    font-family: Inter, sans-serif;
+    width: fit-content;
+    height: fit-content;
+    background-color: white;
+    padding: 16px;
+    border-radius: 6px;
+    color: green;
+}
